@@ -1,7 +1,7 @@
 OpenSCAD file for Customizable Yagi Antenna Holder
 Developed by Szymon Reiter and based on Blaz Bratus - Institute IRNAS Race - www.irnas.eu
 License: Creative Commons Attribution-ShareAlike 4.0 International License
-Version: 1.1
+Version: 1.0
 
 [OpenSCAD file to download](https://github.com/canislupus11/Yagi_Holder/blob/master/yagi_antenna_holder_screws.scad)
 
