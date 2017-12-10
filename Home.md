@@ -6,3 +6,5 @@ Version: 1.1
 [OpenSCAD file to download](https://github.com/canislupus11/Yagi_Holder/blob/master/yagi_antenna_holder_screws.scad)
 
 ![Antenna holder](https://raw.githubusercontent.com/canislupus11/Yagi_Holder/master/Screenshot_2017_12_10_14_52_58.png)
+
+![Printed part](https://raw.githubusercontent.com/canislupus11/Yagi_Holder/master/photo_2017-12-10_15-16-25.jpg)
